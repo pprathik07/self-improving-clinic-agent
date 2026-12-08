@@ -6,7 +6,6 @@ A multi-turn patient scheduling agent (book, reschedule, cancel) with a **three-
 
 - Safety is enforced **in code** (state machine + guards), not just in the prompt.
 - Behavior text lives in **`policy/policy_v1.yaml`** — the loop may edit only that file.
-- Built for the 2care.ai Software Engineer (AI / Agents) take-home.
 - Stack: Python 3.12+, `uv`, Pydantic, PyYAML, `google-genai` / `openai` (OpenRouter), pytest.
 
 ## Results at a Glance
